@@ -1,0 +1,12 @@
+Sector,Activity,Quantity,EmissionFactor,Output
+Agriculture,Fertiliser use,3284952.63,1.90,3283
+Land-use change and forestry,Forest cleared,1014630.43,0.46,1015
+Waste,Waste generated,2095537.63,0.93,2096
+Buildings,Natural gas,1569602.94,2.04,1569
+Industry,Coal combustion,1311041.32,2.42,1311
+Manufacturing and construction,Coal combustion,2563938.02,2.42,2564
+Transport,Diesel/petrol,3165432.84,2.68,3165
+Electricity and heat,Coal/gas power,20739634.15,0.82,20740
+Fugitive emissions,Fossil fuel prod.,2228422.08,1.54,2228
+Other fuel combustion,Fuel oil,191787.30,3.15,192
+Aviation and shipping,Jet/marine fuel,387316.46,3.16,387
