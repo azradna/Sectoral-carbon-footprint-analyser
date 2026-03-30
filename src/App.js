@@ -135,7 +135,6 @@ function Overview({ data }) {
 function Emissions({ data }) {
   const sorted = [...data].sort((a, b) => b.emission - a.emission);
   const top3   = sorted.slice(0, 3);
-  const total  = data.reduce((s, d) => s + d.emission, 0);
 
   return (
     <div className="page fade-in">
